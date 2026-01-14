@@ -1,0 +1,16 @@
+Lab 2 – Dart Essentials Practice Lab
+1. Objective
+This lab helps students build a strong foundation in Dart by practicing core language features including program structure, data types, variables, collections, control flow, functions, OOP basics, null safety, async/await, and streams.
+All exercises can run directly on DartPad, Android Studio, or VS Code.
+2. Requirements
+Complete five exercises covering the fundamental concepts of Dart:
+Basic Syntax & Data Types – practice printing output and using core types.
+Collections & Operators – manipulate lists, sets, and maps using Dart operators.
+Control Flow & Functions – implement logic using if/else, switch, loops, and functions.
+Intro OOP – create classes, constructors, inheritance, and method overriding.
+Async & Null Safety – work with async/await, Futures, and null-safety operators.
+Each task must:
+Compile and run successfully.
+Print results to the console.
+Contain comments explaining the code.
+
