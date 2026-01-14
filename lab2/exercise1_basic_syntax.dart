@@ -4,7 +4,7 @@
 void main() {
   // 1. String - Chuỗi ký tự
   String name = 'Nguyen Van A';
-  String greeting = "Xin chào";
+  String greeting = "Xin chào A";
   String multiLine = '''
   Đây là chuỗi
   nhiều dòng
